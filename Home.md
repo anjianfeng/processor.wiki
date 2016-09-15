@@ -1,4 +1,4 @@
-Welcome to the computer organization and architecture lesson!
+Welcome to the Computer Organization and Architecture lesson!
 I'm Jianfeng An.
 
 
