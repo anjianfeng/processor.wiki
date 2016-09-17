@@ -60,7 +60,13 @@ http://cs.nyu.edu/courses/fall16/CSCI-GA.3033-017/
 
 2016: CSCI-GA.3033-017 Special Topic: Multicore Programming
 
+http://courses.csail.mit.edu/6.846/#L1473
 
+Spring 2010：6.846 Parallel Computing (H)
+
+http://csg.csail.mit.edu/6.823/lecnotes.html
+
+6.823 Computer System Architecture - Spring 2016
 
 
 
