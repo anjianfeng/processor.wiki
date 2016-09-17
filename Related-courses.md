@@ -40,6 +40,9 @@ https://courseware.stanford.edu/pg/courses/lectures/95981
 
 EE382a: Advanced Processor Architecture (Fall 2010)
 
+http://www.cs.cmu.edu/~fp/courses/15213-s07/schedule.html
+
+Spring 2007：15-213 Introduction to Computer Systems
 
 
 
