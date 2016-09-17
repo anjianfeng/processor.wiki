@@ -48,6 +48,10 @@ http://www.ecs.umass.edu/ece/andras/courses/ECE668/
 
 Advanced Computer Architecture (2016 Edition**)
 
+http://cs.nyu.edu/courses/spring12/CSCI-GA.3033-012/
+
+Spring 2012：Graphics Processing Units (GPUs): Architecture and Programming
+
 
 
 
