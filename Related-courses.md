@@ -32,6 +32,13 @@ http://www.cs.utah.edu/~rajeev/cs6810/
 
 Spring 2016: CS/ECE 6810 Computer Architecture with Youtube video
 
+http://ece757.ece.wisc.edu/
+
+Spring 2015 ECE/CS 757 Advanced Computer Architecture II with PPT
+
+
+
+
 
 
 
