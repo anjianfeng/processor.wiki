@@ -16,6 +16,10 @@ http://mprc.pku.edu.cn/courses/organization/autumn2015/
 
 北京大学 程旭教授等
 
+http://cs.nyu.edu/courses/fall16/CSCI-UA.0436-001/class-notes.html
+
+2016: CSCI-UA.0436 Computer Architecture
+
 
 ***
 Advanced courses for graduated students:
@@ -52,6 +56,9 @@ http://cs.nyu.edu/courses/spring12/CSCI-GA.3033-012/
 
 Spring 2012：Graphics Processing Units (GPUs): Architecture and Programming
 
+http://cs.nyu.edu/courses/fall16/CSCI-GA.3033-017/
+
+2016: CSCI-GA.3033-017 Special Topic: Multicore Programming
 
 
 
