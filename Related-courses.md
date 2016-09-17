@@ -36,7 +36,9 @@ http://ece757.ece.wisc.edu/
 
 Spring 2015 ECE/CS 757 Advanced Computer Architecture II with PPT
 
+https://courseware.stanford.edu/pg/courses/lectures/95981
 
+EE382a: Advanced Processor Architecture (Fall 2010)
 
 
 
