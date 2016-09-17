@@ -6,6 +6,12 @@ http://meseec.ce.rit.edu/eecc550-winter2012/
 
 Muhammad Shaaban, computer organization fourth edition 
 
+http://www.cs.utah.edu/~rajeev/cs3810/
+
+Fall 2015: CS/ECE 3810 Computer Organization with Youtube videos.
+
+
+
 http://mprc.pku.edu.cn/courses/organization/autumn2015/
 
 北京大学 程旭教授等
@@ -21,6 +27,12 @@ Muhammad Shaaban, computer architecture third edition
 http://meseec.ce.rit.edu/cmpe655-fall2015/
 
 Muhammad Shaaban, multiple processor system
+
+http://www.cs.utah.edu/~rajeev/cs6810/
+
+Spring 2016: CS/ECE 6810 Computer Architecture with Youtube video
+
+
 
 
 
